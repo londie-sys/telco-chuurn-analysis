@@ -24,3 +24,7 @@ Some cells in the retention matrix are small.
 
 Charge bands are simple cut-offs (50 and 85), and there is no revenues or customer lifetime value data.
 
+
+## Dataset Note
+The raw dataset (`telco_customer_churn.csv`, 110.8 MB) is excluded from this repository due to GitHub's 100MB file size limit. All preprocessing, cohort analysis, and visualizations (`Churn_heatmaps.png`) were generated directly from this dataset using `telco.py`.
+
